@@ -87,3 +87,63 @@
 #### Пояснения
 
 1. Шаблон - HTML-разметка с указанием полей, в которые вставляются данные. Шаблонизатор Freemarker поддерживает разные типы данных, циклы, условия и различные функции.
+
+2. Geoserver отдает данные в формате:
+
+```
+{
+"type":"FeatureCollection",
+"features":[
+   {
+      "type":"Feature",
+      "id":"dt_gaul_geom.fid-138e3070879",
+      "geometry":{
+         "type":"MultiPolygon",
+         "coordinates":[
+            [
+               [
+                  [
+                     XXXXXXXXXX,
+                     XXXXXXXXXX
+                  ],
+                  ...
+                  [
+                     XXXXXXXXXX,
+                     XXXXXXXXXX
+                  ]
+               ]
+            ]
+         ]
+      },
+      "geometry_name":"at_geom",
+      "properties":{
+         "bk_gaul":X,
+         "at_admlevel":0,
+         "at_iso3":"XXX",
+         "ia_name":"XXXX",
+         "at_gaul_l0":X,
+         "bbox":[
+            XXXX,
+            XXXX,
+            XXXX,
+            XXXX
+         ]
+      }
+   }
+],
+"crs":{
+   "type":"EPSG",
+   "properties":{
+      "code":"4326"
+   }
+},
+"bbox":[
+   XXXX,
+   XXXX,
+   XXXX,
+   XXXX
+]
+}
+```
+
+
