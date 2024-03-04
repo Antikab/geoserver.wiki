@@ -141,4 +141,16 @@
 
 ```
 
+Данные для проверки в песочнице:
 
+Template - код шаблона
+
+Data model
+
+```
+type = {"name": "Имя таблицы", "attributes": [{"isGeometry": true, "name": "имя_1"}, {"isGeometry": false, "name": "имя_1"}, {"isGeometry": false, "name": "имя_2"}]}
+
+features = [{"attributes": [{"value": "Значение_1_1"}, {"value": "Значение_1_2"}, {"value": "Значение_1_3"}]}, {"attributes": [{"value": "Значение_2_1"}, {"value": "Значение_2_2"}, {"value": "Значение_2_3"}]}]
+```
+
+Output Format выбрать HTML
