@@ -90,7 +90,7 @@
 
 2. Geoserver отдает данные в формате:
 
-```
+```json
 {
 "type":"FeatureCollection",
 "features":[
