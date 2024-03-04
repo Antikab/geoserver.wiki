@@ -97,12 +97,14 @@
     "attributes": [
       {
         "isGeometry": true,
-        "attributeGeo": "****"
-      },
-      {
         "name": "имя_1"
       },
       {
+        "isGeometry": false,
+        "name": "имя_1"
+      },
+      {
+        "isGeometry": false,
         "name": "имя_2"
       }
     ]
