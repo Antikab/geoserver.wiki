@@ -92,57 +92,36 @@
 
 ```json
 {
-"type":"FeatureCollection",
-"features":[
-   {
-      "type":"Feature",
-      "id":"dt_gaul_geom.fid-138e3070879",
-      "geometry":{
-         "type":"MultiPolygon",
-         "coordinates":[
-            [
-               [
-                  [
-                     XXXXXXXXXX,
-                     XXXXXXXXXX
-                  ],
-                  ...
-                  [
-                     XXXXXXXXXX,
-                     XXXXXXXXXX
-                  ]
-               ]
-            ]
-         ]
+"type": {
+   "name": "Имя таблицы",
+   "attributes": [
+      {
+         "isGeometry": true,
+         "attributeGeo: "",
       },
-      "geometry_name":"at_geom",
-      "properties":{
-         "bk_gaul":X,
-         "at_admlevel":0,
-         "at_iso3":"XXX",
-         "ia_name":"XXXX",
-         "at_gaul_l0":X,
-         "bbox":[
-            XXXX,
-            XXXX,
-            XXXX,
-            XXXX
-         ]
-      }
+      {
+         "name": "имя_1",",
+      },
+      {
+         "name": "имя_2",
+      },
+   ]
+},
+
+"features":[
+   { 
+      attributes": [
+         "value":"Значение_1_1",
+         "value":"Значение_1_2",
+         "value":"Значение_1_3",
+      ],
+      [
+         "value":"Значение_2_1",
+         "value":"Значение_2_2",
+         "value":"Значение_2_3",
+      ],
    }
 ],
-"crs":{
-   "type":"EPSG",
-   "properties":{
-      "code":"4326"
-   }
-},
-"bbox":[
-   XXXX,
-   XXXX,
-   XXXX,
-   XXXX
-]
 }
 ```
 
