@@ -92,37 +92,51 @@
 
 ```json
 {
-"type": {
-   "name": "Имя таблицы",
-   "attributes": [
+  "type": {
+    "name": "Имя таблицы",
+    "attributes": [
       {
-         "isGeometry": true,
-         "attributeGeo: "",
+        "isGeometry": true,
+        "attributeGeo": "****"
       },
       {
-         "name": "имя_1",",
+        "name": "имя_1"
       },
       {
-         "name": "имя_2",
-      },
-   ]
-},
-
-"features":[
-   { 
-      attributes": [
-         "value":"Значение_1_1",
-         "value":"Значение_1_2",
-         "value":"Значение_1_3",
-      ],
-      [
-         "value":"Значение_2_1",
-         "value":"Значение_2_2",
-         "value":"Значение_2_3",
-      ],
-   }
-],
+        "name": "имя_2"
+      }
+    ]
+  },
+  "features": [
+    {
+      "attributes": [
+        {
+          "value": "Значение_1_1"
+        },
+        {
+          "value": "Значение_1_2"
+        },
+        {
+          "value": "Значение_1_3"
+        }
+      ]
+    },
+    {
+      "attributes": [
+        {
+          "value": "Значение_2_1"
+        },
+        {
+          "value": "Значение_2_2"
+        },
+        {
+          "value": "Значение_2_3"
+        }
+      ]
+    }
+  ]
 }
+
 ```
 
 
