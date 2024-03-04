@@ -1,4 +1,4 @@
-* [Официальная документация](https://docs.geoserver.org/stable/en/user/tutorials/GetFeatureInfo/html.html)
+* [Официальная документация по GetFeatureInfo](https://docs.geoserver.org/stable/en/user/tutorials/GetFeatureInfo/html.html)
 * [Официальная документация по языку шаблонизатора Freemarker](https://freemarker.apache.org/docs/index.html)
 * [Песочница для тестирования работы шаблона](https://try.freemarker.apache.org/)
 
