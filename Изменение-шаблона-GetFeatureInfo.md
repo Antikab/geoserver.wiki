@@ -6,7 +6,7 @@
 
 2. Меняем / создаем содержимое:
 
-```html
+```freemarker
 <div class="container">
     <table class="featureInfo table">
         <caption><h3>${type.name}</h3></caption>
