@@ -12,7 +12,7 @@
         <caption><h3>${type.name}</h3></caption>
         <tbody>
           <#list 0..type.attributes?size-1 as i>
-           <#if !type.attributes[i].isGeometry>
+           <#if !type.attributes[i].isGeometry && type.attributes[i].name != "db2gse_st_area_shape_" && type.attributes[i].name != "db2gse_sdelength_shape_">
              <tr>
               <th>${type.attributes[i?index].name?replace("_", " ", "i")?cap_first}</th>
                 <#list features as feature>
@@ -145,7 +145,7 @@
 
 `<#list 0..type.attributes?size-1 as i>` - Проход циклом по параметру `type.attributes`. Переменная i - сам элемент массива `type.attributes`. Цикл от 0 до числа элементов `type.attributes` - 1 (в массиве индексы начинаются с 0). Цикл отрисовывает строки таблицы (так как параметры и значения в таблице должны быть расположены по строкам, а не по столбцам)
 
-`<#if !type.attributes[i].isGeometry>` - если элемент массива `type.attributes` имеет параметр `isGeometry: false`, то отрисуется разметка ниже в шаблоне. Код нужен, чтобы в таблицу не попали значения геометрии.
+` <#if !type.attributes[i].isGeometry && type.attributes[i].name != "db2gse_st_area_shape_" && type.attributes[i].name != "db2gse_sdelength_shape_">` - если элемент массива `type.attributes` имеет параметр `isGeometry: false` и имя не равное `db2gse_sdelength_shape_` и `db2gse_st_area_shape_`, то отрисуется разметка ниже в шаблоне. Код нужен, чтобы в таблицу не попали значения геометрии и значения с названиями `db2gse_sdelength_shape_` и `db2gse_st_area_shape_` .
 
 `<th>${type.attributes[i?index].name?replace("_", " ", "i")?cap_first}</th>` - отрисовка заглавной (первой) ячейки строки (наименование параметра). Где `type.attributes[i?index]` - ссылка на атрибут в массиве по индексу элемента в массиве (по номеру строки),  `name?replace("_", " ", "i")` - в параметре `name` (наименование параметра) ищет все символы `_` и заменяет на пробел (например, "Наименование_параметра" станет "Наименование параметра"), `cap_first` - в параметре `name` (наименование параметра) делает первую букву заглавной
 
@@ -160,7 +160,7 @@ Template - код шаблона
 Data model
 
 ```
-type = {"name": "Имя таблицы", "attributes": [{"isGeometry": true, "name": "имя_1"}, {"isGeometry": false, "name": "имя_1"}, {"isGeometry": false, "name": "имя_2"}]}
+type = {"name": "Имя таблицы", "attributes": [{"isGeometry": true, "name": "db2gse_sdelength_shape_"}, {"isGeometry": false, "name": "db2gse_st_area_shape_"}, {"isGeometry": false, "name": "имя_2"}]}
 
 features = [{"attributes": [{"value": "Значение_1_1"}, {"value": "Значение_1_2"}, {"value": "Значение_1_3"}]}, {"attributes": [{"value": "Значение_2_1"}, {"value": "Значение_2_2"}, {"value": "Значение_2_3"}]}]
 ```
